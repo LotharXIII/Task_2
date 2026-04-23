@@ -1,0 +1,11 @@
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/orders
+        METHOD: POST
+        JSON: {"ingredients": ["61c0c5a71d1f82001bdaaa6c", "61c0c5a71d1f82001bdaaa6f", "61c0c5a71d1f82001bdaaa72"]}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"name":"Spicy \xd0\xb1\xd0\xb5\xd1\x81\xd1\x81\xd0\xbc\xd0\xb5\xd1\x80\xd1\x82\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xba\xd1\x80\xd0\xb0\xd1\x82\xd0\xbe\xd1\x80\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xb1\xd1\x83\xd1\x80\xd0\xb3\xd0\xb5\xd1\x80","order":{"number":2110}}'
+        JSON: {'success': True, 'name': 'Spicy бессмертный краторный бургер', 'order': {'number': 2110}}
+    

@@ -1,0 +1,45 @@
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/register
+        METHOD: POST
+        JSON: {"email": "evse11@example.com", "password": "aELCHky%(1", "name": "kudrjavtsevaaleksandra"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"evse11@example.com","name":"kudrjavtsevaaleksandra"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM4OTg0MjcwMDAxYmU4OGY2MiIsImlhdCI6MTc3Njk2MjI0OCwiZXhwIjoxNzc2OTYzNDQ4fQ.m--DCVhuthjCetdjoDpAMU81fpmrLtghUJwb5yQt6Gc","refreshToken":"587f05168df9901e5ce2c3e0b9970b390b83c13d2e11c4910ebb84165c49dbfb0bcf325086c7f0e2"}'
+        JSON: {'success': True, 'user': {'email': 'evse11@example.com', 'name': 'kudrjavtsevaaleksandra'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM4OTg0MjcwMDAxYmU4OGY2MiIsImlhdCI6MTc3Njk2MjI0OCwiZXhwIjoxNzc2OTYzNDQ4fQ.m--DCVhuthjCetdjoDpAMU81fpmrLtghUJwb5yQt6Gc', 'refreshToken': '587f05168df9901e5ce2c3e0b9970b390b83c13d2e11c4910ebb84165c49dbfb0bcf325086c7f0e2'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/orders
+        METHOD: POST
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM4OTg0MjcwMDAxYmU4OGY2MiIsImlhdCI6MTc3Njk2MjI0OCwiZXhwIjoxNzc2OTYzNDQ4fQ.m--DCVhuthjCetdjoDpAMU81fpmrLtghUJwb5yQt6Gc
+    JSON: {"ingredients": ["61c0c5a71d1f82001bdaaa6c", "61c0c5a71d1f82001bdaaa6f", "61c0c5a71d1f82001bdaaa72"]}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"name":"Spicy \xd0\xb1\xd0\xb5\xd1\x81\xd1\x81\xd0\xbc\xd0\xb5\xd1\x80\xd1\x82\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xba\xd1\x80\xd0\xb0\xd1\x82\xd0\xbe\xd1\x80\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xb1\xd1\x83\xd1\x80\xd0\xb3\xd0\xb5\xd1\x80","order":{"ingredients":[{"_id":"61c0c5a71d1f82001bdaaa6c","name":"\xd0\x9a\xd1\x80\xd0\xb0\xd1\x82\xd0\xbe\xd1\x80\xd0\xbd\xd0\xb0\xd1\x8f \xd0\xb1\xd1\x83\xd0\xbb\xd0\xba\xd0\xb0 N-200i","type":"bun","proteins":80,"fat":24,"carbohydrates":53,"calories":420,"price":1255,"image":"https://code.s3.yandex.net/react/code/bun-02.png","image_mobile":"https://code.s3.yandex.net/react/code/bun-02-mobile.png","image_large":"https://code.s3.yandex.net/react/code/bun-02-large.png","__v":0},{"_id":"61c0c5a71d1f82001bdaaa6f","name":"\xd0\x9c\xd1\x8f\xd1\x81\xd0\xbe \xd0\xb1\xd0\xb5\xd1\x81\xd1\x81\xd0\xbc\xd0\xb5\xd1\x80\xd1\x82\xd0\xbd\xd1\x8b\xd1\x85 \xd0\xbc\xd0\xbe\xd0\xbb\xd0\xbb\xd1\x8e\xd1\x81\xd0\xba\xd0\xbe\xd0\xb2 Protostomia","type":"main","proteins":433,"fat":244,"carbohydrates":33,"calories":420,"price":1337,"image":"https://code.s3.yandex.net/react/code/meat-02.png","image_mobile":"https://code.s3.yandex.net/react/code/meat-02-mobile.png","image_large":"https://code.s3.yandex.net/react/code/meat-02-large.png","__v":0},{"_id":"61c0c5a71d1f82001bdaaa72","name":"\xd0\xa1\xd0\xbe\xd1\x83\xd1\x81 Spicy-X","type":"sauce","proteins":30,"fat":20,"carbohydrates":40,"calories":30,"price":90,"image":"https://code.s3.yandex.net/react/code/sauce-02.png","image_mobile":"https://code.s3.yandex.net/react/code/sauce-02-mobile.png","image_large":"https://code.s3.yandex.net/react/code/sauce-02-large.png","__v":0}],"_id":"69ea4ac9984270001be88f64","owner":{"name":"kudrjavtsevaaleksandra","email":"evse11@example.com","createdAt":"2026-04-23T16:37:28.944Z","updatedAt":"2026-04-23T16:37:28.944Z"},"status":"done","name":"Spicy \xd0\xb1\xd0\xb5\xd1\x81\xd1\x81\xd0\xbc\xd0\xb5\xd1\x80\xd1\x82\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xba\xd1\x80\xd0\xb0\xd1\x82\xd0\xbe\xd1\x80\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xb1\xd1\x83\xd1\x80\xd0\xb3\xd0\xb5\xd1\x80","createdAt":"2026-04-23T16:37:29.291Z","updatedAt":"2026-04-23T16:37:31.537Z","number":374719,"price":2682}}'
+        JSON: {'success': True, 'name': 'Spicy бессмертный краторный бургер', 'order': {'ingredients': [{'_id': '61c0c5a71d1f82001bdaaa6c', 'name': 'Краторная булка N-200i', 'type': 'bun', 'proteins': 80, 'fat': 24, 'carbohydrates': 53, 'calories': 420, 'price': 1255, 'image': 'https://code.s3.yandex.net/react/code/bun-02.png', 'image_mobile': 'https://code.s3.yandex.net/react/code/bun-02-mobile.png', 'image_large': 'https://code.s3.yandex.net/react/code/bun-02-large.png', '__v': 0}, {'_id': '61c0c5a71d1f82001bdaaa6f', 'name': 'Мясо бессмертных моллюсков Protostomia', 'type': 'main', 'proteins': 433, 'fat': 244, 'carbohydrates': 33, 'calories': 420, 'price': 1337, 'image': 'https://code.s3.yandex.net/react/code/meat-02.png', 'image_mobile': 'https://code.s3.yandex.net/react/code/meat-02-mobile.png', 'image_large': 'https://code.s3.yandex.net/react/code/meat-02-large.png', '__v': 0}, {'_id': '61c0c5a71d1f82001bdaaa72', 'name': 'Соус Spicy-X', 'type': 'sauce', 'proteins': 30, 'fat': 20, 'carbohydrates': 40, 'calories': 30, 'price': 90, 'image': 'https://code.s3.yandex.net/react/code/sauce-02.png', 'image_mobile': 'https://code.s3.yandex.net/react/code/sauce-02-mobile.png', 'image_large': 'https://code.s3.yandex.net/react/code/sauce-02-large.png', '__v': 0}], '_id': '69ea4ac9984270001be88f64', 'owner': {'name': 'kudrjavtsevaaleksandra', 'email': 'evse11@example.com', 'createdAt': '2026-04-23T16:37:28.944Z', 'updatedAt': '2026-04-23T16:37:28.944Z'}, 'status': 'done', 'name': 'Spicy бессмертный краторный бургер', 'createdAt': '2026-04-23T16:37:29.291Z', 'updatedAt': '2026-04-23T16:37:31.537Z', 'number': 374719, 'price': 2682}}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/orders
+        METHOD: GET
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM4OTg0MjcwMDAxYmU4OGY2MiIsImlhdCI6MTc3Njk2MjI0OCwiZXhwIjoxNzc2OTYzNDQ4fQ.m--DCVhuthjCetdjoDpAMU81fpmrLtghUJwb5yQt6Gc
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"orders":[{"_id":"69ea4ac9984270001be88f64","ingredients":["61c0c5a71d1f82001bdaaa6c","61c0c5a71d1f82001bdaaa6f","61c0c5a71d1f82001bdaaa72"],"status":"done","name":"Spicy \xd0\xb1\xd0\xb5\xd1\x81\xd1\x81\xd0\xbc\xd0\xb5\xd1\x80\xd1\x82\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xba\xd1\x80\xd0\xb0\xd1\x82\xd0\xbe\xd1\x80\xd0\xbd\xd1\x8b\xd0\xb9 \xd0\xb1\xd1\x83\xd1\x80\xd0\xb3\xd0\xb5\xd1\x80","createdAt":"2026-04-23T16:37:29.291Z","updatedAt":"2026-04-23T16:37:31.537Z","number":374719}],"total":374719,"totalToday":307}'
+        JSON: {'success': True, 'orders': [{'_id': '69ea4ac9984270001be88f64', 'ingredients': ['61c0c5a71d1f82001bdaaa6c', '61c0c5a71d1f82001bdaaa6f', '61c0c5a71d1f82001bdaaa72'], 'status': 'done', 'name': 'Spicy бессмертный краторный бургер', 'createdAt': '2026-04-23T16:37:29.291Z', 'updatedAt': '2026-04-23T16:37:31.537Z', 'number': 374719}], 'total': 374719, 'totalToday': 307}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM4OTg0MjcwMDAxYmU4OGY2MiIsImlhdCI6MTc3Njk2MjI0OCwiZXhwIjoxNzc2OTYzNDQ4fQ.m--DCVhuthjCetdjoDpAMU81fpmrLtghUJwb5yQt6Gc
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    

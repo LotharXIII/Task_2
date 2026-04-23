@@ -1,0 +1,34 @@
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/register
+        METHOD: POST
+        JSON: {"email": "efimovavasilisa@example.com", "password": "1OsnNEry^B", "name": "vladilenarhipov"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"efimovavasilisa@example.com","name":"vladilenarhipov"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWRhOTg0MjcwMDAxYmU4OGY3NCIsImlhdCI6MTc3Njk2MjI2NiwiZXhwIjoxNzc2OTYzNDY2fQ.NRGOFRFkQOK9C3awnZYIylbewhriDOU3NgTw44vhMc8","refreshToken":"f90f3fd2dcb86e3f3366660c4924cbfbf0141b982e10e715f6841d5b017698a9eaf5bbac34c43858"}'
+        JSON: {'success': True, 'user': {'email': 'efimovavasilisa@example.com', 'name': 'vladilenarhipov'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWRhOTg0MjcwMDAxYmU4OGY3NCIsImlhdCI6MTc3Njk2MjI2NiwiZXhwIjoxNzc2OTYzNDY2fQ.NRGOFRFkQOK9C3awnZYIylbewhriDOU3NgTw44vhMc8', 'refreshToken': 'f90f3fd2dcb86e3f3366660c4924cbfbf0141b982e10e715f6841d5b017698a9eaf5bbac34c43858'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/user
+        METHOD: PATCH
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWRhOTg0MjcwMDAxYmU4OGY3NCIsImlhdCI6MTc3Njk2MjI2NiwiZXhwIjoxNzc2OTYzNDY2fQ.NRGOFRFkQOK9C3awnZYIylbewhriDOU3NgTw44vhMc8
+    JSON: {"name": "mfedotov"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"efimovavasilisa@example.com","name":"mfedotov"}}'
+        JSON: {'success': True, 'user': {'email': 'efimovavasilisa@example.com', 'name': 'mfedotov'}}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWRhOTg0MjcwMDAxYmU4OGY3NCIsImlhdCI6MTc3Njk2MjI2NiwiZXhwIjoxNzc2OTYzNDY2fQ.NRGOFRFkQOK9C3awnZYIylbewhriDOU3NgTw44vhMc8
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    

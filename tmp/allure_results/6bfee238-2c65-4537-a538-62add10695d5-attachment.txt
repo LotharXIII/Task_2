@@ -1,0 +1,10 @@
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/orders
+        METHOD: GET
+    
+    RESPONSE:
+        STATUS_CODE: 401
+        CONTENT: b'{"success":false,"message":"You should be authorised"}'
+        JSON: {'success': False, 'message': 'You should be authorised'}
+    
