@@ -1,0 +1,33 @@
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/register
+        METHOD: POST
+        JSON: {"email": "venedikt_1971@example.org", "password": "sihPQ$Z@!0", "name": "fainajakusheva"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"success":true,"user":{"email":"venedikt_1971@example.org","name":"fainajakusheva"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM2OTg0MjcwMDAxYmU4OGY2MCIsImlhdCI6MTc3Njk2MjI0NiwiZXhwIjoxNzc2OTYzNDQ2fQ.nh5whdlZKFBDhruecqBdIMLC9fj1OfVculWL4SeNHsQ","refreshToken":"04ccdcd37e75e640b93b74f6c5167ad83ee2bafa19bb1f3aaf44ff51e9e32d60966a67ffc0d7eac2"}'
+        JSON: {'success': True, 'user': {'email': 'venedikt_1971@example.org', 'name': 'fainajakusheva'}, 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM2OTg0MjcwMDAxYmU4OGY2MCIsImlhdCI6MTc3Njk2MjI0NiwiZXhwIjoxNzc2OTYzNDQ2fQ.nh5whdlZKFBDhruecqBdIMLC9fj1OfVculWL4SeNHsQ', 'refreshToken': '04ccdcd37e75e640b93b74f6c5167ad83ee2bafa19bb1f3aaf44ff51e9e32d60966a67ffc0d7eac2'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/register
+        METHOD: POST
+        JSON: {"email": "venedikt_1971@example.org", "password": "_9OiabKxxc", "name": "lavrkrasilnikov"}
+
+    RESPONSE:
+        STATUS_CODE: 403
+        CONTENT: b'{"success":false,"message":"User already exists"}'
+        JSON: {'success': False, 'message': 'User already exists'}
+    
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/user
+        METHOD: DELETE
+        HEADERS.AUTHORIZATION: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZWE0YWM2OTg0MjcwMDAxYmU4OGY2MCIsImlhdCI6MTc3Njk2MjI0NiwiZXhwIjoxNzc2OTYzNDQ2fQ.nh5whdlZKFBDhruecqBdIMLC9fj1OfVculWL4SeNHsQ
+
+    RESPONSE:
+        STATUS_CODE: 202
+        CONTENT: b'{"success":true,"message":"User successfully removed"}'
+        JSON: {'success': True, 'message': 'User successfully removed'}
+    

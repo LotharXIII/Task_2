@@ -1,0 +1,11 @@
+
+    REQUEST:
+        URL: https://stellarburgers.education-services.ru/api/auth/register
+        METHOD: POST
+        JSON: {"email": "filaret2005@example.org", "name": "zatsevaolga"}
+
+    RESPONSE:
+        STATUS_CODE: 403
+        CONTENT: b'{"success":false,"message":"Email, password and name are required fields"}'
+        JSON: {'success': False, 'message': 'Email, password and name are required fields'}
+    
